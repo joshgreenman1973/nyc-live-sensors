@@ -1,21 +1,21 @@
 {
- "generated": "2026-11-29T02:07:15.334Z",
+ "generated": "2026-11-29T02:17:15.407Z",
  "nyiso": {
-  "nycLoadMw": 5238.007,
-  "isoLoadMw": 16622.811,
-  "asOf": "2026-11-29T01:50:00.000Z",
+  "nycLoadMw": 5226.985,
+  "isoLoadMw": 16554.007599999997,
+  "asOf": "2026-11-29T02:00:00.000Z",
   "fuelMix": [
    {
     "fuel": "Dual Fuel",
-    "mw": 3300
+    "mw": 3272
    },
    {
     "fuel": "Natural Gas",
-    "mw": 3316
+    "mw": 3297
    },
    {
     "fuel": "Nuclear",
-    "mw": 3342
+    "mw": 3343
    },
    {
     "fuel": "Other Fossil Fuels",
@@ -23,220 +23,192 @@
    },
    {
     "fuel": "Other Renewables",
-    "mw": 208
+    "mw": 210
    },
    {
     "fuel": "Wind",
-    "mw": 1585
+    "mw": 1572
    },
    {
     "fuel": "Hydro",
-    "mw": 3018
+    "mw": 2996
    }
   ],
-  "fuelAsOf": "2026-11-29T01:50:00.000Z",
-  "nycPriceMwh": 36.93,
-  "priceAsOf": "2026-11-29T02:05:00.000Z"
+  "fuelAsOf": "2026-11-29T02:00:00.000Z",
+  "nycPriceMwh": 35.41,
+  "priceAsOf": "2026-11-29T02:15:00.000Z"
  },
  "buoy": {
-  "waveHeightM": 1.1,
-  "domPeriodS": 8,
+  "waveHeightM": 1.2,
+  "domPeriodS": 7,
   "waterTempC": 12.7,
-  "windMs": 12,
-  "airTempC": 11.6,
-  "pressureHpa": 1008.9,
-  "asOf": "2026-11-29T01:20:00.000Z"
+  "windMs": 11,
+  "airTempC": 11.3,
+  "pressureHpa": 1009,
+  "asOf": "2026-11-29T01:50:00.000Z"
  },
  "aircraft": {
-  "asOf": "2026-11-29T02:07:16.002Z",
+  "asOf": "2026-11-29T02:17:16.000Z",
   "ac": [
    {
-    "flight": "EDV5118",
-    "r": "N306PQ",
+    "flight": "UAL1039",
+    "r": "B737-M9",
+    "t": "B39M",
+    "category": "A3",
+    "alt_baro": 6125,
+    "gs": 273,
+    "lat": 40.6527,
+    "lon": -74.6136
+   },
+   {
+    "flight": "EDV4918",
+    "r": "N135EV",
     "t": "CRJ9",
     "category": "A3",
-    "alt_baro": 23000,
-    "gs": 332,
-    "lat": 40.5713,
-    "lon": -74.6035
+    "alt_baro": 17700,
+    "gs": 315,
+    "lat": 40.7921,
+    "lon": -74.6023
+   },
+   {
+    "flight": "UAL1240",
+    "r": "N29717",
+    "t": "B737",
+    "category": "A3",
+    "alt_baro": 15425,
+    "gs": 336,
+    "lat": 40.82,
+    "lon": -74.5333
+   },
+   {
+    "flight": "RPA4580",
+    "r": "N429YX",
+    "t": "E75L",
+    "category": "A3",
+    "alt_baro": 17525,
+    "gs": 321,
+    "lat": 40.7721,
+    "lon": -74.4226
+   },
+   {
+    "flight": "RPA5743",
+    "r": "N244JQ",
+    "t": "E75L",
+    "category": "A3",
+    "alt_baro": 17125,
+    "gs": 280,
+    "lat": 40.3761,
+    "lon": -74.2953
+   },
+   {
+    "flight": "RPA4512",
+    "r": "N410YX",
+    "t": "E75L",
+    "category": "A3",
+    "alt_baro": 8100,
+    "gs": 315,
+    "lat": 40.4971,
+    "lon": -74.2834
+   },
+   {
+    "flight": "UAL389",
+    "r": "N97424",
+    "t": "B39M",
+    "category": "A3",
+    "alt_baro": 5100,
+    "gs": 256,
+    "lat": 40.9055,
+    "lon": -74.2388
+   },
+   {
+    "flight": "N287VC",
+    "r": "N287VC",
+    "t": "P28B",
+    "category": "A1",
+    "alt_baro": 1150,
+    "gs": 113,
+    "lat": 40.5442,
+    "lon": -74.2359
+   },
+   {
+    "flight": "APZ131",
+    "r": "HL8387",
+    "t": "B789",
+    "category": "A5",
+    "alt_baro": 4650,
+    "gs": 255,
+    "lat": 41.0471,
+    "lon": -74.2037
+   },
+   {
+    "flight": "DLH413",
+    "r": "D-AIXR",
+    "t": "A359",
+    "category": "A5",
+    "alt_baro": 1425,
+    "gs": 161,
+    "lat": 40.6651,
+    "lon": -74.1843
+   },
+   {
+    "flight": "DAL1014",
+    "r": "N873DN",
+    "t": "B739",
+    "category": "A3",
+    "alt_baro": 14225,
+    "gs": 352,
+    "lat": 41.1284,
+    "lon": -74.1628
    },
    {
     "flight": "UAL458",
     "r": "N17753",
     "t": "B737",
     "category": "A3",
-    "alt_baro": 6100,
-    "gs": 270,
-    "lat": 40.699,
-    "lon": -74.5732
+    "alt_baro": 700,
+    "gs": 129,
+    "lat": 40.7224,
+    "lon": -74.1458
    },
    {
-    "flight": "SWA4956",
-    "r": "N8668A",
-    "t": "B738",
+    "flight": "UAL700",
+    "r": "N37450",
+    "t": "B39M",
     "category": "A3",
-    "alt_baro": 20300,
-    "gs": 344,
-    "lat": 40.7363,
-    "lon": -74.5204
+    "alt_baro": 3300,
+    "gs": 263,
+    "lat": 40.8935,
+    "lon": -74.1305
    },
    {
-    "flight": "GJS4495",
-    "r": "N550GJ",
-    "t": "CRJ7",
-    "category": "A2",
-    "alt_baro": 5125,
-    "gs": 289,
-    "lat": 40.8162,
-    "lon": -74.4857
+    "flight": "ACA1007",
+    "r": "C-GKUH",
+    "t": "A333",
+    "category": "A5",
+    "alt_baro": 41000,
+    "gs": 482,
+    "lat": 40.833,
+    "lon": -74.1237
    },
    {
-    "flight": "N200PK",
-    "category": "A1",
-    "alt_baro": 2625,
-    "gs": 115,
-    "lat": 40.6102,
-    "lon": -74.3899
-   },
-   {
-    "flight": "JZA825",
-    "r": "C-FLJZ",
-    "t": "CRJ7",
+    "flight": "UAL1628",
+    "r": "N37554",
+    "t": "B39M",
     "category": "A3",
-    "alt_baro": 28500,
-    "gs": 391,
-    "lat": 40.8448,
-    "lon": -74.3837
+    "alt_baro": 1875,
+    "gs": 160,
+    "lat": 40.7745,
+    "lon": -74.1125
    },
    {
-    "flight": "JBU692",
-    "r": "N598JB",
-    "t": "A320",
-    "category": "A3",
-    "alt_baro": 33875,
-    "gs": 493,
-    "lat": 40.3259,
-    "lon": -74.3632
-   },
-   {
-    "flight": "EDV5040",
-    "r": "N294PQ",
-    "t": "CRJ9",
-    "category": "A3",
-    "alt_baro": 14900,
-    "gs": 307,
-    "lat": 40.8084,
-    "lon": -74.3164
-   },
-   {
-    "flight": "DAL2404",
-    "r": "N940DU",
-    "t": "B739",
-    "category": "A3",
-    "alt_baro": 7900,
-    "gs": 290,
-    "lat": 40.3564,
-    "lon": -74.3003
-   },
-   {
-    "flight": "AAL1626",
-    "r": "N923AN",
-    "t": "B738",
-    "category": "A3",
-    "alt_baro": 9825,
-    "gs": 317,
-    "lat": 40.4989,
-    "lon": -74.2797
-   },
-   {
-    "flight": "RPA3625",
-    "r": "N731YX",
+    "flight": "RPA4704",
+    "r": "N418YX",
     "t": "E75L",
     "category": "A3",
-    "alt_baro": 5725,
-    "gs": 268,
-    "lat": 40.675,
-    "lon": -74.2357
-   },
-   {
-    "flight": "N360SM",
-    "r": "N360SM",
-    "t": "F2TH",
-    "category": "A2",
-    "alt_baro": 2125,
-    "gs": 206,
-    "lat": 40.802,
-    "lon": -74.2166
-   },
-   {
-    "flight": "JBU1506",
-    "r": "N657JB",
-    "t": "A320",
-    "category": "A3",
-    "alt_baro": 3150,
-    "gs": 271,
-    "lat": 40.9169,
-    "lon": -74.2032
-   },
-   {
-    "flight": "N123QS",
-    "r": "N123QS",
-    "t": "GL5T",
-    "category": "A3",
-    "alt_baro": 11725,
-    "gs": 361,
-    "lat": 41.0582,
-    "lon": -74.1744
-   },
-   {
-    "flight": "UAL167",
-    "r": "N22992",
-    "t": "B789",
-    "category": "A5",
-    "alt_baro": 150,
-    "gs": 89,
-    "lat": 40.6917,
-    "lon": -74.1691
-   },
-   {
-    "flight": "UAL2480",
-    "r": "N17133",
-    "t": "B752",
-    "category": "A4",
-    "alt_baro": 400,
-    "gs": 129,
-    "lat": 40.7081,
-    "lon": -74.1548
-   },
-   {
-    "flight": "UAL82",
-    "r": "N24990",
-    "t": "B789",
-    "category": "A5",
-    "alt_baro": 9225,
-    "gs": 317,
-    "lat": 40.775,
-    "lon": -74.1537
-   },
-   {
-    "flight": "JBU2144",
-    "r": "N618JB",
-    "t": "A320",
-    "category": "A3",
-    "alt_baro": 1650,
-    "gs": 153,
-    "lat": 40.7655,
-    "lon": -74.1183
-   },
-   {
-    "flight": "DAL468",
-    "r": "N382DN",
-    "t": "A321",
-    "category": "A3",
-    "alt_baro": 6425,
-    "gs": 287,
-    "lat": 40.5877,
-    "lon": -74.0935
+    "alt_baro": 4925,
+    "gs": 276,
+    "lat": 40.5743,
+    "lon": -74.1085
    },
    {
     "flight": "EJA633",
@@ -249,202 +221,243 @@
     "lon": -74.0682
    },
    {
-    "flight": "EJA544",
-    "r": "N544QS",
-    "t": "C68A",
+    "flight": "VNT99",
+    "r": "N99CT",
+    "t": "CL60",
     "category": "A2",
-    "alt_baro": 1850,
-    "gs": 163,
-    "lat": 40.9397,
-    "lon": -74.0538
+    "alt_baro": 125,
+    "gs": 115,
+    "lat": 40.852,
+    "lon": -74.0594
    },
    {
-    "flight": "JBU195",
-    "r": "N564JB",
+    "flight": "RPA5658",
+    "r": "N215JQ",
+    "t": "E75L",
+    "category": "A3",
+    "alt_baro": 9000,
+    "gs": 263,
+    "lat": 40.5011,
+    "lon": -73.9861
+   },
+   {
+    "flight": "JBU1199",
+    "r": "N508JL",
     "t": "A320",
     "category": "A3",
-    "alt_baro": 12175,
-    "gs": 330,
-    "lat": 40.7696,
-    "lon": -74.0505
+    "alt_baro": 7475,
+    "gs": 272,
+    "lat": 40.843,
+    "lon": -73.9841
    },
    {
-    "flight": "ROU1862",
-    "r": "C-GMLS",
+    "flight": "RPA4411",
+    "r": "N640RW",
+    "t": "E170",
+    "category": "A3",
+    "alt_baro": 4150,
+    "gs": 278,
+    "lat": 40.715,
+    "lon": -73.9249
+   },
+   {
+    "flight": "RPA5722",
+    "r": "N217JQ",
+    "t": "E75L",
+    "category": "A3",
+    "alt_baro": 4125,
+    "gs": 205,
+    "lat": 40.8489,
+    "lon": -73.902
+   },
+   {
+    "flight": "ICE42P",
+    "r": "TF-ICN",
     "t": "B38M",
     "category": "A3",
-    "alt_baro": 37000,
-    "gs": 463,
-    "lat": 40.9858,
-    "lon": -73.9616
+    "alt_baro": 29925,
+    "gs": 572,
+    "lat": 40.3803,
+    "lon": -73.8739
    },
    {
-    "flight": "EDV4970",
-    "r": "N912XJ",
-    "t": "CRJ9",
+    "flight": "DAL468",
+    "r": "N382DN",
+    "t": "A321",
     "category": "A3",
-    "alt_baro": 14575,
-    "gs": 330,
-    "lat": 40.6208,
-    "lon": -73.9589
-   },
-   {
-    "flight": "FFT3423",
-    "r": "N390FR",
-    "t": "A20N",
-    "category": "A3",
-    "alt_baro": 5450,
-    "gs": 247,
-    "lat": 40.8875,
-    "lon": -73.9095
-   },
-   {
-    "flight": "AAL1152",
-    "r": "N659AW",
-    "t": "A320",
-    "category": "A3",
-    "alt_baro": 29000,
-    "gs": 543,
-    "lat": 40.5883,
-    "lon": -73.9025
-   },
-   {
-    "flight": "DAL2361",
-    "r": "N3739P",
-    "t": "B738",
-    "category": "A3",
-    "alt_baro": 1800,
-    "gs": 149,
-    "lat": 40.7936,
-    "lon": -73.8909
-   },
-   {
-    "flight": "UAL2783",
-    "r": "N14231",
-    "t": "B738",
-    "category": "A3",
-    "alt_baro": 3300,
-    "gs": 294,
-    "lat": 40.7468,
-    "lon": -73.8675
-   },
-   {
-    "flight": "JBU1701",
-    "r": "N3058J",
-    "t": "BCS3",
-    "category": "A3",
-    "alt_baro": 4350,
-    "gs": 249,
-    "lat": 40.6,
-    "lon": -73.8599
-   },
-   {
-    "flight": "ACA736",
-    "r": "C-FDGQ",
-    "t": "A320",
-    "category": "A3",
-    "alt_baro": 1225,
-    "gs": 125,
-    "lat": 40.8302,
-    "lon": -73.8338
+    "alt_baro": 250,
+    "gs": 134,
+    "lat": 40.7875,
+    "lon": -73.869
    },
    {
     "flight": "ATN3303",
     "r": "N239AZ",
     "t": "B763",
     "category": "A5",
-    "alt_baro": 2600,
+    "alt_baro": 22750,
+    "gs": 329,
+    "lat": 41.0703,
+    "lon": -73.8664
+   },
+   {
+    "flight": "DAL685",
+    "r": "N579DT",
+    "t": "A21N",
+    "category": "A3",
+    "alt_baro": 1575,
     "gs": 159,
-    "lat": 40.6451,
-    "lon": -73.8268
+    "lat": 40.6465,
+    "lon": -73.8167
    },
    {
-    "flight": "RPA4736",
-    "r": "N863RW",
-    "t": "E170",
-    "category": "A3",
-    "alt_baro": 2125,
-    "gs": 115,
-    "lat": 40.8662,
-    "lon": -73.7902
-   },
-   {
-    "flight": "DAL1943",
-    "r": "N596DT",
-    "category": "A3",
-    "alt_baro": 6100,
-    "gs": 303,
-    "lat": 40.5624,
-    "lon": -73.7681
-   },
-   {
-    "flight": "CPA3296",
-    "r": "B-LJA",
-    "t": "B748",
-    "category": "A5",
-    "alt_baro": 8625,
-    "gs": 313,
-    "lat": 40.3892,
-    "lon": -73.7524
-   },
-   {
-    "flight": "DAL624",
-    "r": "N658DL",
-    "t": "B752",
-    "category": "A4",
-    "alt_baro": 1025,
-    "gs": 116,
-    "lat": 40.6236,
-    "lon": -73.7148
-   },
-   {
-    "flight": "AAL2849",
-    "r": "N986NN",
+    "flight": "AAL1626",
+    "r": "N923AN",
     "t": "B738",
     "category": "A3",
-    "alt_baro": 17175,
-    "gs": 348,
-    "lat": 40.8944,
-    "lon": -73.6182
+    "alt_baro": 1725,
+    "gs": 138,
+    "lat": 40.8545,
+    "lon": -73.8119
    },
    {
-    "flight": "JBU1842",
-    "r": "N3077J",
-    "t": "BCS3",
-    "category": "A3",
-    "alt_baro": 4550,
-    "gs": 248,
-    "lat": 40.3763,
-    "lon": -73.6107
-   },
-   {
-    "flight": "CSG2546",
-    "r": "B-2071",
-    "t": "B77L",
+    "flight": "SWR15X",
+    "r": "HB-JHE",
+    "t": "A333",
     "category": "A5",
-    "alt_baro": 9425,
-    "gs": 333,
-    "lat": 40.681,
-    "lon": -73.5941
+    "alt_baro": 4300,
+    "gs": 307,
+    "lat": 40.5703,
+    "lon": -73.7991
    },
    {
-    "flight": "JBU1138",
-    "r": "N3308J",
+    "flight": "DAL2404",
+    "r": "N940DU",
+    "t": "B739",
+    "category": "A3",
+    "alt_baro": 2775,
+    "gs": 146,
+    "lat": 40.8689,
+    "lon": -73.7357
+   },
+   {
+    "flight": "EDV4970",
+    "r": "N912XJ",
+    "t": "CRJ9",
+    "category": "A3",
+    "alt_baro": 1925,
+    "gs": 103,
+    "lat": 40.5887,
+    "lon": -73.6855
+   },
+   {
+    "flight": "EDV5219",
+    "r": "N478PX",
+    "t": "CRJ9",
+    "category": "A3",
+    "alt_baro": 1700,
+    "gs": 106,
+    "lat": 40.6062,
+    "lon": -73.6761
+   },
+   {
+    "flight": "N810CK",
+    "r": "N810CK",
+    "t": "GLEX",
+    "category": "A3",
+    "alt_baro": 2025,
+    "gs": 141,
+    "lat": 40.9933,
+    "lon": -73.6506
+   },
+   {
+    "flight": "SCX8715",
+    "r": "N837SY",
+    "t": "B738",
+    "category": "A3",
+    "alt_baro": 23000,
+    "gs": 428,
+    "lat": 40.6046,
+    "lon": -73.6455
+   },
+   {
+    "flight": "JBU1470",
+    "r": "N2048J",
+    "t": "A21N",
+    "category": "A3",
+    "alt_baro": 30800,
+    "gs": 533,
+    "lat": 40.7322,
+    "lon": -73.6382
+   },
+   {
+    "flight": "DAL2912",
+    "r": "N378DA",
+    "t": "B738",
+    "category": "A3",
+    "alt_baro": 2875,
+    "gs": 251,
+    "lat": 40.4598,
+    "lon": -73.6207
+   },
+   {
+    "flight": "JBU2053",
+    "r": "N2102J",
+    "t": "A21N",
+    "category": "A3",
+    "alt_baro": 11200,
+    "gs": 351,
+    "lat": 40.4547,
+    "lon": -73.6035
+   },
+   {
+    "flight": "EDV4909",
+    "r": "N920XJ",
+    "t": "CRJ9",
+    "category": "A3",
+    "alt_baro": 3125,
+    "gs": 131,
+    "lat": 40.5631,
+    "lon": -73.583
+   },
+   {
+    "flight": "JTL10",
+    "r": "N10HC",
+    "t": "E35L",
+    "category": "A2",
+    "alt_baro": 17150,
+    "gs": 342,
+    "lat": 40.8039,
+    "lon": -73.5811
+   },
+   {
+    "flight": "JBU158",
+    "r": "N561JB",
+    "t": "A320",
+    "category": "A3",
+    "alt_baro": 3100,
+    "gs": 135,
+    "lat": 40.5293,
+    "lon": -73.5096
+   },
+   {
+    "flight": "JBU796",
+    "r": "N3196J",
     "t": "BCS3",
     "category": "A3",
-    "alt_baro": 26975,
-    "gs": 513,
-    "lat": 40.8598,
-    "lon": -73.44
+    "alt_baro": 26925,
+    "gs": 504,
+    "lat": 40.8879,
+    "lon": -73.3977
    }
   ]
  },
  "subway": {
-  "trains": 376,
+  "trains": 366,
   "feedsOk": 8,
   "feeds": 8,
   "alerts": 19,
-  "asOf": "2026-11-29T02:07:16.816Z"
+  "asOf": "2026-11-29T02:17:16.852Z"
  },
  "rail": {
   "lirr": {
@@ -452,114 +465,104 @@
    "viaVehicles": true
   },
   "mnr": {
-   "trains": 117,
+   "trains": 114,
    "viaVehicles": true
   },
-  "asOf": "2026-11-29T02:07:17.061Z"
+  "asOf": "2026-11-29T02:17:17.032Z"
  },
  "ferry": {
-  "vessels": 4,
+  "vessels": 2,
   "positions": [
    {
-    "lat": 40.74416,
-    "lon": -73.96848,
-    "label": "H107"
-   },
-   {
-    "lat": 40.70424,
-    "lon": -74.00105,
-    "label": "H204"
-   },
-   {
-    "lat": 40.75701,
-    "lon": -73.95235,
+    "lat": 40.77164,
+    "lon": -73.93586,
     "label": "H208"
    },
    {
-    "lat": 40.64638,
-    "lon": -74.07385,
+    "lat": 40.67043,
+    "lon": -74.04432,
     "label": "H123"
    }
   ],
-  "asOf": "2026-11-29T02:07:17.165Z"
+  "asOf": "2026-11-29T02:17:17.153Z"
  },
  "cameras": {
   "total": 975,
   "list": [
    {
-    "name": "Central Park West @ 86 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/8a6bc417-4877-4ebe-8052-88c1b261baf1/image"
+    "name": "Fordham Rd @ Major Deegan Expy",
+    "url": "https://webcams.nyctmc.org/api/cameras/b591a4be-a1aa-4978-ab2c-be4a17eb190e/image"
    },
    {
-    "name": "C1-CBE-10-SB_at_Brx.Rvr_Pkwy-Ex4A",
-    "url": "https://webcams.nyctmc.org/api/cameras/efea49ae-8d39-4ebd-b2a9-9259361d4233/image"
+    "name": "7 Ave @ 34 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/ee1b1d85-e8ce-485f-a539-12962933eb9f/image"
    },
    {
-    "name": "Belt Pkwy @ Plumb 3 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/111e79a9-eb5a-44d0-b062-481ac0a81901/image"
+    "name": "BB-68 South Rdwy @ Above Water St/Bklyn",
+    "url": "https://webcams.nyctmc.org/api/cameras/45756112-04f9-429f-9754-1939e25f4184/image"
    },
    {
-    "name": "C3-SIE-14-WB_at_Hyland_Blvd_Ex14",
-    "url": "https://webcams.nyctmc.org/api/cameras/f8dec92a-babd-4547-99d1-3808ee61ce79/image"
+    "name": "C3-WSE-06-NB_at_Muldoon_Ave-Ex5",
+    "url": "https://webcams.nyctmc.org/api/cameras/efc538d1-4711-4f6e-b81c-e555fc37d127/image"
    },
    {
-    "name": "Woodhaven Blvd @ 91 ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/5d1261df-ddca-435a-9292-a0474c44c104/image"
+    "name": "Rockaway Blvd @ Van Wyck Expy E S/R",
+    "url": "https://webcams.nyctmc.org/api/cameras/857e40b2-566a-4917-bc08-47920babf3f9/image"
    },
    {
-    "name": "BB-29 North East Manhattan Tower",
-    "url": "https://webcams.nyctmc.org/api/cameras/6726b334-f246-475b-9d1d-464dae09d403/image"
+    "name": "C1-MDE-15-NB_at_Jerome_Ave-Ex13",
+    "url": "https://webcams.nyctmc.org/api/cameras/32bf4789-4142-4484-b110-88343799a40b/image"
    },
    {
-    "name": "Pelham Pkwy @ Stillwell Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/6029af32-7e3c-412f-804e-b34166300799/image"
+    "name": "10 Ave @ 42 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/b55781b8-827c-40e3-b094-27c289d22f7a/image"
    },
    {
-    "name": "BQE @ Pearl St",
-    "url": "https://webcams.nyctmc.org/api/cameras/3576217a-82e8-4f2a-854f-3de97ef37362/image"
+    "name": "Cadman Plz W @ Prospect St",
+    "url": "https://webcams.nyctmc.org/api/cameras/6a896a3f-45cc-4611-86aa-5ded034217ea/image"
    },
    {
-    "name": "C3-WSE-07-NB_at_Frsh_Kills_Crk-Ex5",
-    "url": "https://webcams.nyctmc.org/api/cameras/1222cb4f-2ed6-44f6-9550-29dd2cd6b839/image"
+    "name": "Hylan Blvd @ Huguenot Ave",
+    "url": "https://webcams.nyctmc.org/api/cameras/5e7535c0-fee4-4989-8481-0addea488020/image"
    },
    {
-    "name": "Beach Channel Dr @ Beach 69 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/3cede892-0c4e-47ac-9a1a-1c837e9753c4/image"
+    "name": "Northern Blvd @ 108 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/822f0cb4-827d-41cd-8f35-2b328a8c1d24/image"
    },
    {
-    "name": "Grand St @ Broadway",
-    "url": "https://webcams.nyctmc.org/api/cameras/63e79f0b-7dea-4c8e-864c-f3315f9cc62c/image"
+    "name": "Grand Concourse @ E 149 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/62380b5a-8960-4c2b-9125-d7f088605a7f/image"
    },
    {
-    "name": "East Gun Hill RD @ Allerton Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/c914c9ae-00b2-4b77-abb9-0a85f903e34e/image"
+    "name": "2 Ave @ 59 St (QBB)",
+    "url": "https://webcams.nyctmc.org/api/cameras/c61490de-9ab7-4321-919c-cf8ad9ca5100/image"
    },
    {
-    "name": "Belt Pkwy @ Ocean Pkwy",
-    "url": "https://webcams.nyctmc.org/api/cameras/9bdd7740-762f-48e9-b40c-3db03c2a43f5/image"
+    "name": "Ocean Pkwy @ Church Ave",
+    "url": "https://webcams.nyctmc.org/api/cameras/2293205b-2b15-44da-8220-6833a13c5a80/image"
    },
    {
-    "name": "Narrows Rd South @ Hylan Blvd",
-    "url": "https://webcams.nyctmc.org/api/cameras/bfcd953c-3faf-48ea-a49a-848c706399b6/image"
+    "name": "C3-KWV-02-NB_at_Bloomngdale_Rd-Ex2",
+    "url": "https://webcams.nyctmc.org/api/cameras/2e70dd1f-b21f-4215-bc22-237a1d79eb71/image"
    },
    {
-    "name": "Woodhaven Blvd @ Rockaway Blvd",
-    "url": "https://webcams.nyctmc.org/api/cameras/1d839733-c963-44bc-9da4-f02ba20ca307/image"
+    "name": "C5-GCP-14_WB_at_76th_Road-Ex13",
+    "url": "https://webcams.nyctmc.org/api/cameras/4589cc19-b5b5-4696-a199-20f753ec74c4/image"
    },
    {
-    "name": "Park Ave @ 96 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/e73b2210-e5e7-42c0-a48f-5ce07b28da43/image"
+    "name": "Fordham Rd @ Grand Concourse",
+    "url": "https://webcams.nyctmc.org/api/cameras/f6ca5824-45da-48a9-8268-2725eed58b79/image"
    },
    {
-    "name": "C1-CBX-17-Med_at_E.Tremont_Ave-Ex10",
-    "url": "https://webcams.nyctmc.org/api/cameras/99098e73-0848-4c19-895e-f81651f76c39/image"
+    "name": "3 Ave @ 14 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/63bf5db0-582d-4482-ad51-52338c7f9906/image"
    },
    {
-    "name": "BB-63 North Rdwy @ Bklyn Twr East",
-    "url": "https://webcams.nyctmc.org/api/cameras/83404149-7deb-43ee-81b5-66fe804c0feb/image"
+    "name": "BQE @ Sands St (eastbound) - video detection",
+    "url": "https://webcams.nyctmc.org/api/cameras/68fc6239-198c-4d14-a408-0128d6bf0ace/image"
    }
   ],
-  "asOf": "2026-11-29T02:07:17.530Z"
+  "asOf": "2026-11-29T02:17:17.533Z"
  },
  "coned": {
   "customersOut": 112,
@@ -568,33 +571,33 @@
   "asOf": "2026-11-29T02:05:00.000Z"
  },
  "path": {
-  "arrivals": 45,
+  "arrivals": 41,
   "stations": 13,
-  "asOf": "2026-11-29T02:07:17.845Z"
+  "asOf": "2026-11-29T02:17:18.111Z"
  },
  "reservoirs": {
   "pctFull": 82,
   "pctNormal": 81.7,
   "pageDate": "November 27, 2026",
-  "asOf": "2026-11-29T02:07:18.236Z"
+  "asOf": "2026-11-29T02:17:18.416Z"
  },
  "scooters": {
   "lime": {
-   "total": 4762,
-   "scooters": 4762,
+   "total": 4738,
+   "scooters": 4738,
    "ebikes": 0,
-   "updated": "2026-11-29T02:07:18.000Z"
+   "updated": "2026-11-29T02:17:18.000Z"
   },
   "bird": {
-   "total": 69,
-   "scooters": 40,
+   "total": 68,
+   "scooters": 39,
    "ebikes": 0,
-   "updated": "2026-11-29T02:05:56.000Z"
+   "updated": "2026-11-29T02:15:57.000Z"
   },
-  "asOf": "2026-11-29T02:07:19.698Z"
+  "asOf": "2026-11-29T02:17:19.403Z"
  },
  "airnow": {
-  "observed": "2026-11-29T01:00:00.000Z",
+  "observed": "2026-11-29T02:00:00.000Z",
   "readings": [
    {
     "parameter": "PM2.5",
@@ -608,6 +611,6 @@
    }
   ],
   "source": "New York Dept. of Environmental Conservation",
-  "asOf": "2026-11-29T02:07:20.076Z"
+  "asOf": "2026-11-29T02:17:19.832Z"
  }
 }
