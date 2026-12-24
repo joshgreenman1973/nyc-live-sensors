@@ -697,10 +697,10 @@ const FEEDS = [
   {
     id: "ships", domain: "water", title: "Ships in the harbor", wide: false,
     instrument: "Automatic Identification System transponders on every large vessel, heard by volunteer shore receivers around the harbor",
-    source: `${A("aisstream.io", "https://aisstream.io/")} volunteer network, via the harbor relay`,
+    source: `${A("Open Waters AIS", "https://openwaters.io/ais/")} and ${A("AISHub contributors", "https://www.aishub.net")}`,
     every: 300,
     async run(f) {
-      const vessels = await listenAIS(25000);
+      const vessels = await harborShips();
       if (!vessels.length) throw new Error("no AIS traffic heard");
       STATE.ships = vessels; mapPush("ships");
       const moving = vessels.filter(x => (x.sog ?? 0) > 0.5);
@@ -1208,28 +1208,17 @@ async function radarEchoCheck(urls) {
   } catch { return null; }
 }
 
-/* Listen to the harbor's Automatic Identification System relay for a spell
-   and return every vessel heard. The stream key lives inside the Cloudflare
-   Worker, so the page needs none. */
-function listenAIS(ms) {
-  return new Promise(resolve => {
-    const v = new Map();
-    let ws;
-    try { ws = new WebSocket("wss://nyc-harbor-ais-relay.josh-greenman.workers.dev"); }
-    catch { return resolve([]); }
-    const done = () => {
-      try { ws.close(); } catch {}
-      resolve([...v.values()].filter(o => o.lat != null));
-    };
-    const timer = setTimeout(done, ms);
-    ws.addEventListener("message", ev => {
-      let m; try { m = JSON.parse(ev.data); } catch { return; }
-      let o = v.get(m.mmsi); if (!o) { o = {}; v.set(m.mmsi, o); }
-      if (m.type === "pos") { o.lat = m.lat; o.lon = m.lon; o.sog = m.sog; if (m.name) o.name = m.name; }
-      else if (m.type === "static") { if (m.name) o.name = m.name; o.st = m.shipType; }
-    });
-    ws.addEventListener("error", () => { clearTimeout(timer); done(); });
-  });
+/* Ships heard in the harbor in the last 15 minutes, from Open Waters' public
+   vessel list. Buoys and shore stations share the list and are left out. */
+async function harborShips() {
+  const r = await fetch("https://ais.openwaters.io/v1/vessels?bbox=40.45,-74.28,40.92,-73.70&max_age=15m",
+    { signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error(`Open Waters answered ${r.status}`);
+  return (await r.json()).features
+    .filter(f => f.properties.kind === "vessel" && f.geometry)
+    .map(({ properties: p, geometry: g }) => ({
+      lat: g.coordinates[1], lon: g.coordinates[0], sog: p.sog, name: p.name, st: p.type
+    }));
 }
 
 function coopsDate() {
