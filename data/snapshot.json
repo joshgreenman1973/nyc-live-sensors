@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-26T07:19:29.429Z",
+ "generated": "2026-12-26T07:29:29.348Z",
  "nyiso": {
-  "nycLoadMw": 4525.8457,
-  "isoLoadMw": 14858.7773,
-  "asOf": "2026-12-26T07:05:00.000Z",
+  "nycLoadMw": 4527.1323,
+  "isoLoadMw": 14867.731500000002,
+  "asOf": "2026-12-26T07:15:00.000Z",
   "fuelMix": [
    {
     "fuel": "Dual Fuel",
-    "mw": 1905
+    "mw": 2038
    },
    {
     "fuel": "Natural Gas",
-    "mw": 1707
+    "mw": 1769
    },
    {
     "fuel": "Nuclear",
@@ -23,51 +23,61 @@
    },
    {
     "fuel": "Other Renewables",
-    "mw": 239
+    "mw": 231
    },
    {
     "fuel": "Wind",
-    "mw": 2392
+    "mw": 2373
    },
    {
     "fuel": "Hydro",
-    "mw": 2389
+    "mw": 2176
    }
   ],
-  "fuelAsOf": "2026-12-26T07:00:00.000Z",
-  "nycPriceMwh": 20.47,
-  "priceAsOf": "2026-12-26T07:15:00.000Z"
+  "fuelAsOf": "2026-12-26T07:10:00.000Z",
+  "nycPriceMwh": 20.45,
+  "priceAsOf": "2026-12-26T07:25:00.000Z"
  },
  "buoy": {
   "waveHeightM": 1.5,
   "domPeriodS": 11,
   "waterTempC": 11,
   "windMs": 11,
-  "airTempC": 3.9,
-  "pressureHpa": 1024.8,
-  "asOf": "2026-12-26T06:40:00.000Z"
+  "airTempC": 4,
+  "pressureHpa": 1025.4,
+  "asOf": "2026-12-26T06:50:00.000Z"
  },
  "aircraft": {
-  "asOf": "2026-12-26T07:19:30.000Z",
+  "asOf": "2026-12-26T07:29:30.000Z",
   "ac": [
    {
     "flight": "N557BH",
     "r": "N557BH",
     "t": "B429",
     "category": "A7",
-    "alt_baro": 1525,
-    "gs": 45,
-    "lat": 40.7314,
-    "lon": -73.9809
+    "alt_baro": 1625,
+    "gs": 2,
+    "lat": 40.7331,
+    "lon": -73.9778
+   },
+   {
+    "flight": "BWA551",
+    "r": "9Y-SUR",
+    "t": "B38M",
+    "category": "A3",
+    "alt_baro": 10000,
+    "gs": 337,
+    "lat": 40.4016,
+    "lon": -73.6112
    }
   ]
  },
  "subway": {
-  "trains": 220,
+  "trains": 218,
   "feedsOk": 8,
   "feeds": 8,
   "alerts": 6,
-  "asOf": "2026-12-26T07:19:30.770Z"
+  "asOf": "2026-12-26T07:29:31.014Z"
  },
  "rail": {
   "lirr": {
@@ -78,12 +88,12 @@
    "trains": 76,
    "viaVehicles": true
   },
-  "asOf": "2026-12-26T07:19:30.944Z"
+  "asOf": "2026-12-26T07:29:31.149Z"
  },
  "ferry": {
   "vessels": 0,
   "positions": [],
-  "asOf": "2026-12-26T07:19:31.059Z"
+  "asOf": "2026-12-26T07:29:31.285Z"
  },
  "cameras": {
   "total": 969,
@@ -164,28 +174,28 @@
   "asOf": "2026-12-26T06:09:10.022Z"
  },
  "coned": {
-  "customersOut": 154,
+  "customersOut": 155,
   "customersServed": 3626606,
-  "outages": 49,
-  "asOf": "2026-12-26T07:05:00.000Z"
+  "outages": 47,
+  "asOf": "2026-12-26T07:20:00.000Z"
  },
  "path": {
-  "arrivals": 27,
+  "arrivals": 22,
   "stations": 13,
-  "asOf": "2026-12-26T07:19:41.852Z"
+  "asOf": "2026-12-26T07:29:41.821Z"
  },
  "reservoirs": {
   "pctFull": 90.3,
   "pctNormal": 87.8,
   "pageDate": "December 24, 2026",
-  "asOf": "2026-12-26T07:19:42.131Z"
+  "asOf": "2026-12-26T07:29:42.202Z"
  },
  "scooters": {
   "lime": {
-   "total": 4179,
-   "scooters": 4179,
+   "total": 4177,
+   "scooters": 4177,
    "ebikes": 0,
-   "updated": "2026-12-26T07:19:42.000Z"
+   "updated": "2026-12-26T07:29:42.000Z"
   },
   "bird": {
    "total": 1,
@@ -193,23 +203,23 @@
    "ebikes": 0,
    "updated": "2026-12-23T21:42:29.000Z"
   },
-  "asOf": "2026-12-26T07:19:43.584Z"
+  "asOf": "2026-12-26T07:29:43.331Z"
  },
  "airnow": {
   "observed": "2026-12-26T07:00:00.000Z",
   "readings": [
    {
     "parameter": "PM2.5",
-    "aqi": 49,
+    "aqi": 48,
     "category": "Good"
    },
    {
     "parameter": "OZONE",
-    "aqi": 30,
+    "aqi": 28,
     "category": "Good"
    }
   ],
   "source": "New York Dept. of Environmental Conservation",
-  "asOf": "2026-12-26T07:19:43.943Z"
+  "asOf": "2026-12-26T07:29:43.791Z"
  }
 }
