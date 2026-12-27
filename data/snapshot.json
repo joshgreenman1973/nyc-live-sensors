@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-27T13:12:08.200Z",
+ "generated": "2026-12-27T13:22:08.512Z",
  "nyiso": {
-  "nycLoadMw": 4640.716,
-  "isoLoadMw": 15718.804900000001,
-  "asOf": "2026-12-27T12:55:00.000Z",
+  "nycLoadMw": 4657.195,
+  "isoLoadMw": 15755.264000000003,
+  "asOf": "2026-12-27T13:05:00.000Z",
   "fuelMix": [
    {
     "fuel": "Dual Fuel",
-    "mw": 3777
+    "mw": 3832
    },
    {
     "fuel": "Natural Gas",
-    "mw": 2607
+    "mw": 2460
    },
    {
     "fuel": "Nuclear",
@@ -23,29 +23,29 @@
    },
    {
     "fuel": "Other Renewables",
-    "mw": 246
+    "mw": 236
    },
    {
     "fuel": "Wind",
-    "mw": 260
+    "mw": 267
    },
    {
     "fuel": "Hydro",
-    "mw": 3589
+    "mw": 3490
    }
   ],
-  "fuelAsOf": "2026-12-27T12:55:00.000Z",
-  "nycPriceMwh": 34.42,
-  "priceAsOf": "2026-12-27T13:10:00.000Z"
+  "fuelAsOf": "2026-12-27T13:05:00.000Z",
+  "nycPriceMwh": 32.8,
+  "priceAsOf": "2026-12-27T13:20:00.000Z"
  },
  "buoy": {
   "waveHeightM": 0.9,
   "domPeriodS": 10,
-  "waterTempC": 9.9,
+  "waterTempC": 9.8,
   "windMs": 3,
-  "airTempC": 7.3,
+  "airTempC": 7.4,
   "pressureHpa": 1027.9,
-  "asOf": "2026-12-27T12:20:00.000Z"
+  "asOf": "2026-12-27T12:50:00.000Z"
  },
  "aircraft": {
   "asOf": "2026-12-27T09:41:38.500Z",
@@ -133,129 +133,150 @@
   ]
  },
  "subway": {
-  "trains": 334,
+  "trains": 336,
   "feedsOk": 8,
   "feeds": 8,
   "alerts": 20,
-  "asOf": "2026-12-27T13:12:10.178Z"
+  "asOf": "2026-12-27T13:22:10.352Z"
  },
  "rail": {
   "lirr": {
-   "trains": 41,
+   "trains": 36,
    "viaVehicles": true
   },
   "mnr": {
-   "trains": 177,
+   "trains": 179,
    "viaVehicles": true
   },
-  "asOf": "2026-12-27T13:12:10.837Z"
+  "asOf": "2026-12-27T13:22:10.843Z"
  },
  "ferry": {
-  "vessels": 0,
-  "positions": [],
-  "asOf": "2026-12-27T13:12:10.952Z"
+  "vessels": 4,
+  "positions": [
+   {
+    "lat": 40.70404,
+    "lon": -73.97676,
+    "label": "H200"
+   },
+   {
+    "lat": 40.61877,
+    "lon": -74.04544,
+    "label": "H113"
+   },
+   {
+    "lat": 40.70396,
+    "lon": -73.97679,
+    "label": "H119"
+   },
+   {
+    "lat": 40.74889,
+    "lon": -73.96497,
+    "label": "H092"
+   }
+  ],
+  "asOf": "2026-12-27T13:22:10.958Z"
  },
  "cameras": {
   "total": 968,
   "list": [
    {
-    "name": "Riverside Dr @ Washington Br ENT ramp",
-    "url": "https://webcams.nyctmc.org/api/cameras/a9b2501d-062f-43f8-9419-f89faa4f36ba/image"
+    "name": "Canal St @ Broadway",
+    "url": "https://webcams.nyctmc.org/api/cameras/b6369867-aa5f-4df3-8af3-dcac2eb0dfc8/image"
    },
    {
-    "name": "Atlantic Ave @ BQE",
-    "url": "https://webcams.nyctmc.org/api/cameras/dd374f35-08c9-482d-ae36-ce8e7c0cfb54/image"
+    "name": "Belt Pkwy @ Verrazano Bridge",
+    "url": "https://webcams.nyctmc.org/api/cameras/7d06c900-a5e5-49ca-96b9-93a0662a2069/image"
    },
    {
-    "name": "Boston Rd @ Claremont Pkwy @ Wilkins Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/1d5b7624-9334-4348-8119-4d0221988d24/image"
+    "name": "NE Thruway @ Conner St",
+    "url": "https://webcams.nyctmc.org/api/cameras/1f92fccf-56b8-4f9f-bfd2-48e53984606e/image"
    },
    {
-    "name": "Hylan Ave @ Page Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/01ffcaef-7c54-4f16-8668-bce6efbcfcb1/image"
+    "name": "Hylan Blvd @ Richmond Ave",
+    "url": "https://webcams.nyctmc.org/api/cameras/6e9a1a7e-63ad-4cab-b14a-1864040409fb/image"
    },
    {
-    "name": "Cross Bay Blvd @ 107 Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/21fc45fc-30fb-4d6a-ae1b-7d2d2730dfca/image"
+    "name": "Beach Channel Dr @ B 140 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/c8d37f98-5b6f-4a93-bfc5-eadf4f91726a/image"
    },
    {
-    "name": "2 Ave @ 42 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/8f692f55-8118-423b-8bcb-1ea49eaf442b/image"
+    "name": "West St @ Canal St",
+    "url": "https://webcams.nyctmc.org/api/cameras/7d10cfbb-0465-4958-90fc-ddd5349d6635/image"
    },
    {
-    "name": "Bushwick Ave @ De Kalb Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/068461e2-c62f-4ce4-adac-5f9efe92af1d/image"
+    "name": "Wythe Ave @ Williamsburg st E",
+    "url": "https://webcams.nyctmc.org/api/cameras/45b87983-6659-4be7-a354-15d756664204/image"
    },
    {
-    "name": "Hutchhinson River Pkwy @ Waterbury Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/bfeb2434-fd55-4024-8172-f9602ea6ae06/image"
+    "name": "Pelham Shore Rd @ City Island Rd",
+    "url": "https://webcams.nyctmc.org/api/cameras/09afb231-ef10-470f-bf54-0f44fc2dc18f/image"
    },
    {
-    "name": "Drumgoogle Rd E @ Wainwright Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/e7c0ccc5-bf19-453f-a5cd-c02b9feb2123/image"
+    "name": "Morningstar Rd @ Walker St",
+    "url": "https://webcams.nyctmc.org/api/cameras/710191bf-5753-49f7-a524-d0db75526600/image"
    },
    {
-    "name": "College Point Blvd @ Sanford Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/bedbc19d-977d-40b6-ba48-01c5454bea69/image"
+    "name": "Van Dam St Bet. 48 Ave & Hunter Pt",
+    "url": "https://webcams.nyctmc.org/api/cameras/7e36617c-4210-4371-90df-89cfc2d25df2/image"
    },
    {
-    "name": "Varick St @ Beach St",
-    "url": "https://webcams.nyctmc.org/api/cameras/56b99f9c-1f5c-47e2-8c85-d34de045a4ce/image"
+    "name": "E 63 St @ QBB",
+    "url": "https://webcams.nyctmc.org/api/cameras/06d36cfe-a331-4cfd-8ff1-84e4d711e418/image"
    },
    {
-    "name": "Rockaway Pkwy @ Flatlands Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/2048e8ae-11df-4ff9-8f4d-b8621af47081/image"
+    "name": "Atlantic Ave @ Hicks Ave",
+    "url": "https://webcams.nyctmc.org/api/cameras/8820f260-11c9-49dd-8839-0ff47707b6f2/image"
    },
    {
-    "name": "Bronx River Pkwy @ East Gun Hill RD (NB)",
-    "url": "https://webcams.nyctmc.org/api/cameras/36ff050c-ba9c-4920-beaf-ea3b02f2cde5/image"
+    "name": "C1-CBX-18-Med_at_Pennyfield_Av-TNB",
+    "url": "https://webcams.nyctmc.org/api/cameras/e51a2974-8ca2-4fe2-a90a-842685cbbcc9/image"
    },
    {
-    "name": "Victory Blvd @ Morani St-131.26",
-    "url": "https://webcams.nyctmc.org/api/cameras/f51e9c5b-2698-4777-a6be-1e1994b334c2/image"
+    "name": "West Shore Expy @ Victory Blvd",
+    "url": "https://webcams.nyctmc.org/api/cameras/6bf2a18c-275b-4ec5-9242-00fee9d1a467/image"
    },
    {
-    "name": "Northern Blvd @ 114 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/39b42007-16d8-4302-8b8c-602bbb9e9683/image"
+    "name": "Belt Pkwy @ 125 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/0bb2c096-0377-41f7-a451-56944aa8dae2/image"
    },
    {
-    "name": "Park Ave @ E 125 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/a6bd09c7-9195-4e0b-ac0f-78114a7d63a1/image"
+    "name": "BB - Manhattan hub - 156.103",
+    "url": "https://webcams.nyctmc.org/api/cameras/98fc3e41-66be-42d7-8f69-5cc76ae7226f/image"
    },
    {
-    "name": "Old Fulton @ Vine St @ Hicks St",
-    "url": "https://webcams.nyctmc.org/api/cameras/4d84b5d0-c9da-4916-8b0d-4f3d573d3509/image"
+    "name": "Prospect St @ Old Fulton St -156.63",
+    "url": "https://webcams.nyctmc.org/api/cameras/f1912436-d91e-407e-b4a3-d163090f226f/image"
    },
    {
-    "name": "Crotona Pkwy @ Cross Bronx Expwy",
-    "url": "https://webcams.nyctmc.org/api/cameras/4053642d-dd92-4045-ac55-069110659563/image"
+    "name": "WEBSTER AVE @ NEREID AVE",
+    "url": "https://webcams.nyctmc.org/api/cameras/6a841f4c-93ef-4f51-b38d-80e70053ff8d/image"
    }
   ],
-  "asOf": "2026-12-27T13:12:11.674Z"
+  "asOf": "2026-12-27T13:22:11.666Z"
  },
  "coned": {
   "customersOut": 5,
   "customersServed": 3626606,
   "outages": 5,
-  "asOf": "2026-12-27T13:05:00.000Z"
+  "asOf": "2026-12-27T13:20:00.000Z"
  },
  "path": {
-  "arrivals": 24,
+  "arrivals": 29,
   "stations": 13,
-  "asOf": "2026-12-27T13:12:11.909Z"
+  "asOf": "2026-12-27T13:22:11.938Z"
  },
  "reservoirs": {
   "pctFull": 90.3,
   "pctNormal": 87.8,
   "pageDate": "December 24, 2026",
-  "asOf": "2026-12-27T13:12:12.257Z"
+  "asOf": "2026-12-27T13:22:12.130Z"
  },
  "scooters": {
   "lime": {
-   "total": 3996,
-   "scooters": 3996,
+   "total": 3998,
+   "scooters": 3998,
    "ebikes": 0,
-   "updated": "2026-12-27T13:12:12.000Z"
+   "updated": "2026-12-27T13:22:12.000Z"
   },
   "bird": {
    "total": 1,
@@ -263,10 +284,10 @@
    "ebikes": 0,
    "updated": "2026-12-23T21:42:29.000Z"
   },
-  "asOf": "2026-12-27T13:12:12.788Z"
+  "asOf": "2026-12-27T13:22:12.813Z"
  },
  "airnow": {
-  "observed": "2026-12-27T12:00:00.000Z",
+  "observed": "2026-12-27T13:00:00.000Z",
   "readings": [
    {
     "parameter": "PM2.5",
@@ -280,6 +301,6 @@
    }
   ],
   "source": "New York Dept. of Environmental Conservation",
-  "asOf": "2026-12-27T13:12:13.019Z"
+  "asOf": "2026-12-27T13:22:13.045Z"
  }
 }
