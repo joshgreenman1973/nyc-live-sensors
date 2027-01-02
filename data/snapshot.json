@@ -1,21 +1,21 @@
 {
- "generated": "2027-01-02T05:03:11.600Z",
+ "generated": "2027-01-02T05:13:11.539Z",
  "nyiso": {
-  "nycLoadMw": 4948.511,
-  "isoLoadMw": 16238.539600000002,
-  "asOf": "2027-01-02T04:50:00.000Z",
+  "nycLoadMw": 4924.374,
+  "isoLoadMw": 16151.2889,
+  "asOf": "2027-01-02T05:00:00.000Z",
   "fuelMix": [
    {
     "fuel": "Dual Fuel",
-    "mw": 3627
+    "mw": 3617
    },
    {
     "fuel": "Natural Gas",
-    "mw": 4215
+    "mw": 4080
    },
    {
     "fuel": "Nuclear",
-    "mw": 3350
+    "mw": 3349
    },
    {
     "fuel": "Other Fossil Fuels",
@@ -23,298 +23,202 @@
    },
    {
     "fuel": "Other Renewables",
-    "mw": 191
+    "mw": 195
    },
    {
     "fuel": "Wind",
-    "mw": 107
+    "mw": 101
    },
    {
     "fuel": "Hydro",
-    "mw": 2634
+    "mw": 2637
    }
   ],
-  "fuelAsOf": "2027-01-02T04:45:00.000Z",
-  "nycPriceMwh": null,
-  "priceAsOf": null
+  "fuelAsOf": "2027-01-02T04:55:00.000Z",
+  "nycPriceMwh": 42.44,
+  "priceAsOf": "2027-01-02T05:10:00.000Z"
  },
  "buoy": {
   "waveHeightM": 0.7,
   "domPeriodS": 11,
   "waterTempC": 10,
-  "windMs": 2,
+  "windMs": 3,
   "airTempC": 6.5,
-  "pressureHpa": 1019.5,
+  "pressureHpa": 1019.3,
   "asOf": "2027-01-02T04:20:00.000Z"
  },
  "aircraft": {
-  "asOf": "2027-01-02T05:03:12.501Z",
+  "asOf": "2027-01-02T05:13:12.501Z",
   "ac": [
+   {
+    "flight": "JBU128",
+    "r": "N594JB",
+    "t": "A320",
+    "category": "A3",
+    "alt_baro": 3850,
+    "gs": 265,
+    "lat": 40.7449,
+    "lon": -74.562
+   },
    {
     "flight": "UAL512",
     "r": "N37434",
     "t": "B739",
     "category": "A3",
-    "alt_baro": 3825,
-    "gs": 262,
-    "lat": 40.7729,
-    "lon": -74.5308
+    "alt_baro": 600,
+    "gs": 148,
+    "lat": 40.7298,
+    "lon": -74.1409
    },
    {
     "flight": "AAL2824",
     "r": "N111ZM",
     "t": "A321",
     "category": "A3",
-    "alt_baro": 20325,
-    "gs": 464,
-    "lat": 40.9478,
-    "lon": -74.4583
-   },
-   {
-    "flight": "UAL2413",
-    "r": "N69829",
-    "t": "B739",
-    "category": "A3",
-    "alt_baro": 3825,
-    "gs": 263,
-    "lat": 40.9336,
-    "lon": -74.4552
+    "alt_baro": 2675,
+    "gs": 228,
+    "lat": 40.3977,
+    "lon": -73.8644
    },
    {
     "flight": "FFT2432",
     "r": "N653FR",
     "t": "A21N",
     "category": "A3",
-    "alt_baro": 9325,
-    "gs": 304,
-    "lat": 40.3261,
-    "lon": -74.3389
-   },
-   {
-    "flight": "UAL1700",
-    "r": "N29129",
-    "t": "B752",
-    "category": "A4",
-    "alt_baro": 4050,
-    "gs": 267,
-    "lat": 40.9205,
-    "lon": -74.2942
-   },
-   {
-    "flight": "UAE3TK",
-    "r": "A6-EPZ",
-    "t": "B77W",
-    "category": "A5",
-    "alt_baro": 3375,
-    "gs": 247,
-    "lat": 40.692,
-    "lon": -74.2913
-   },
-   {
-    "flight": "AZG9937",
-    "r": "VP-BAA",
-    "t": "B77L",
-    "category": "A5",
-    "alt_baro": 41000,
-    "gs": 507,
-    "lat": 40.33,
-    "lon": -74.2491
-   },
-   {
-    "flight": "UAL392",
-    "r": "N17431",
-    "t": "B39M",
-    "category": "A3",
-    "alt_baro": 5850,
-    "gs": 269,
-    "lat": 40.4346,
-    "lon": -74.2216
-   },
-   {
-    "flight": "DAL520",
-    "r": "N117DX",
-    "t": "A321",
-    "category": "A3",
-    "alt_baro": 6800,
-    "gs": 280,
-    "lat": 40.5786,
-    "lon": -74.0623
-   },
-   {
-    "flight": "DAL2733",
-    "r": "N895DN",
-    "t": "B739",
-    "category": "A3",
-    "alt_baro": 3825,
-    "gs": 218,
-    "lat": 40.8165,
-    "lon": -73.9678
-   },
-   {
-    "alt_baro": 600,
-    "gs": 94,
-    "lat": 40.6779,
-    "lon": -73.8987
-   },
-   {
-    "flight": "AAL1389",
-    "r": "N145AN",
-    "t": "A321",
-    "category": "A3",
-    "alt_baro": 2850,
-    "gs": 210,
-    "lat": 40.8988,
-    "lon": -73.8784
-   },
-   {
-    "alt_baro": 8300,
-    "gs": 140,
-    "lat": 40.6666,
-    "lon": -73.8702
-   },
-   {
-    "flight": "AAL1357",
-    "r": "N851NN",
-    "t": "B738",
-    "category": "A3",
-    "alt_baro": 350,
-    "gs": 153,
-    "lat": 40.6063,
-    "lon": -73.7853
-   },
-   {
-    "flight": "BAW23T",
-    "r": "G-VIIJ",
-    "t": "B772",
-    "category": "A5",
-    "alt_baro": 38000,
-    "gs": 508,
-    "lat": 40.952,
-    "lon": -73.4407
+    "alt_baro": 2050,
+    "gs": 184,
+    "lat": 40.9339,
+    "lon": -73.8367
    },
    {
     "flight": "N347MT",
     "r": "N347MT",
     "t": "EC35",
     "category": "A7",
-    "alt_baro": 375,
-    "gs": 100,
-    "lat": 40.7432,
-    "lon": -73.4195
+    "alt_baro": 875,
+    "gs": 129,
+    "lat": 41.0632,
+    "lon": -73.5934
+   },
+   {
+    "alt_baro": 4300,
+    "gs": 183,
+    "lat": 40.7255,
+    "lon": -73.4466
    }
   ]
  },
  "subway": {
-  "trains": 243,
+  "trains": 239,
   "feedsOk": 8,
   "feeds": 8,
-  "alerts": 9,
-  "asOf": "2027-01-02T05:03:12.952Z"
+  "alerts": 8,
+  "asOf": "2027-01-02T05:13:12.858Z"
  },
  "rail": {
   "lirr": {
-   "trains": 40,
+   "trains": 38,
    "viaVehicles": true
   },
   "mnr": {
-   "trains": 59,
+   "trains": 60,
    "viaVehicles": true
   },
-  "asOf": "2027-01-02T05:03:13.027Z"
+  "asOf": "2027-01-02T05:13:12.958Z"
  },
  "ferry": {
   "vessels": 0,
   "positions": [],
-  "asOf": "2027-01-02T05:03:13.069Z"
+  "asOf": "2027-01-02T05:13:12.972Z"
  },
  "cameras": {
-  "total": 977,
+  "total": 976,
   "list": [
    {
-    "name": "1 ave @ 40 st",
-    "url": "https://webcams.nyctmc.org/api/cameras/af2b479e-ec78-46b0-be35-6bbbd1691460/image"
-   },
-   {
-    "name": "Roebling St @ South 4 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/dc0cb00c-0b2e-4851-9f8a-67954e4adbdb/image"
-   },
-   {
-    "name": "C1-MDE-04-SB_at_Grand_Concrse-Ex3",
-    "url": "https://webcams.nyctmc.org/api/cameras/bed364f9-5249-4285-9b03-70b91ce75baf/image"
-   },
-   {
-    "name": "MLK Expy @ Walker St",
-    "url": "https://webcams.nyctmc.org/api/cameras/ea3029f6-ce2c-463a-9e05-7218862f60a2/image"
-   },
-   {
-    "name": "QBB UL @ Queens Pier",
-    "url": "https://webcams.nyctmc.org/api/cameras/bfcb2b32-7ae7-4060-a39b-80f71a1db289/image"
-   },
-   {
-    "name": "YORK AVENUE @ EAST 60 STREET",
-    "url": "https://webcams.nyctmc.org/api/cameras/9f6b60c8-b940-4eec-a3c5-4b60d24c751b/image"
+    "name": "Park Ave @ 37 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/20b2298a-90cf-463f-b172-0b398a34f061/image"
    },
    {
     "name": "Sands St @ Pearl St",
     "url": "https://webcams.nyctmc.org/api/cameras/82ff853c-50e3-403a-855b-5f17708a4f38/image"
    },
    {
-    "name": "Major Deegan Expwy @ 230 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/041f8f94-fcf8-4860-9a5d-c81fb5c97501/image"
+    "name": "NE Thruway @ Conner St",
+    "url": "https://webcams.nyctmc.org/api/cameras/1f92fccf-56b8-4f9f-bfd2-48e53984606e/image"
    },
    {
-    "name": "West Shore Expy @ Arden Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/23cb2c44-1a40-4950-a914-ee7f1390553c/image"
+    "name": "C3-WSE-05-NB_at_Arden_Ave-Ex4",
+    "url": "https://webcams.nyctmc.org/api/cameras/bc01e999-cfba-409b-9542-19c7e86cf410/image"
    },
    {
-    "name": "LIE @ Oceania St",
-    "url": "https://webcams.nyctmc.org/api/cameras/fcd793fc-d600-40a6-949b-b168d96368fd/image"
+    "name": "Jackson Ave @ 21 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/8a60eb4e-4069-4c0f-9bca-b8cc52915ffb/image"
    },
    {
-    "name": "5 Ave @ 65 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/536e3949-f21d-4fa1-b395-8827e812e689/image"
+    "name": "Broadway @ Battery pl",
+    "url": "https://webcams.nyctmc.org/api/cameras/7cfc551d-403d-46a8-aa74-89f472b7136b/image"
    },
    {
-    "name": "Hamilton Ave @ Henry St",
-    "url": "https://webcams.nyctmc.org/api/cameras/c74510ed-35cf-4908-ad10-f2c9575cc853/image"
+    "name": "Columbia St & BQE ENT and EXIT",
+    "url": "https://webcams.nyctmc.org/api/cameras/89177410-fe37-46fa-8021-5951e3d443c0/image"
    },
    {
-    "name": "Boston Rd @ Claremont Pkwy @ Wilkins Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/1d5b7624-9334-4348-8119-4d0221988d24/image"
+    "name": "Grand Concourse @ 161 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/a95f7916-24ee-4d7e-bc71-6f9f1e009f23/image"
    },
    {
-    "name": "C3-MLK-02-NB_at_Forest_Ave-Ex11",
-    "url": "https://webcams.nyctmc.org/api/cameras/4678c08d-9b89-4dd4-9fa0-234412822bb7/image"
+    "name": "C3-MLK-01-SB_at_Watchogue_Rd-Ex10",
+    "url": "https://webcams.nyctmc.org/api/cameras/8df73045-61fd-4394-b21a-dfa3f440d6e7/image"
    },
    {
-    "name": "Rockaway Blvd @ Farmers Blvd",
-    "url": "https://webcams.nyctmc.org/api/cameras/a2a2f56a-7e69-4423-a014-e9503c8f97a4/image"
+    "name": "Jamaica Ave @ 168 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/52399045-4691-4258-8f82-12000f5719a8/image"
    },
    {
-    "name": "WBB-10 NIR-4 @ FDR RD",
-    "url": "https://webcams.nyctmc.org/api/cameras/af741eca-a192-41be-890a-22c7ae7d159a/image"
+    "name": "Canal Street @ Chrystie Street",
+    "url": "https://webcams.nyctmc.org/api/cameras/8cc75cbc-e050-4947-aee8-639f63fe4ca7/image"
    },
    {
-    "name": "BQE @ Vander Voort Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/fdb5054c-08b7-4a84-91cb-b61aa890d8b0/image"
+    "name": "Wythe Ave @ North 12 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/6a5f91d8-042f-4678-a722-2c3c560dedf2/image"
    },
    {
-    "name": "New Eng Thru @ Bartow",
-    "url": "https://webcams.nyctmc.org/api/cameras/4f806706-c888-4926-932c-f9f3f0255b60/image"
+    "name": "Bruckner Blvd E / White Plains Rd- Camera 1",
+    "url": "https://webcams.nyctmc.org/api/cameras/0951f345-28ef-447c-af7f-1cb4e0e16aa8/image"
+   },
+   {
+    "name": "C3-SIE-06A-E_at_Crafton_Ave_Ex10",
+    "url": "https://webcams.nyctmc.org/api/cameras/cea3d6a8-b248-441a-8acd-188ffa5ea630/image"
+   },
+   {
+    "name": "Cross Bay Blvd @ 107 Ave",
+    "url": "https://webcams.nyctmc.org/api/cameras/21fc45fc-30fb-4d6a-ae1b-7d2d2730dfca/image"
+   },
+   {
+    "name": "West St @ West Houston St",
+    "url": "https://webcams.nyctmc.org/api/cameras/67a4769b-dfb2-4a0d-9605-114df107646c/image"
+   },
+   {
+    "name": "C2-BQE-16-WB_at_Sands_St-Ex29A",
+    "url": "https://webcams.nyctmc.org/api/cameras/4be502c3-830e-40d3-8c39-1047d50adc9c/image"
+   },
+   {
+    "name": "C1-CBX-18-Med_at_Pennyfield_Av-TNB",
+    "url": "https://webcams.nyctmc.org/api/cameras/e51a2974-8ca2-4fe2-a90a-842685cbbcc9/image"
    }
   ],
-  "asOf": "2027-01-02T05:03:13.277Z"
+  "asOf": "2027-01-02T05:13:13.134Z"
  },
  "coned": {
   "customersOut": 21,
   "customersServed": 3626606,
   "outages": 2,
-  "asOf": "2027-01-02T04:50:00.000Z"
+  "asOf": "2027-01-02T05:05:00.000Z"
  },
  "path": {
-  "arrivals": 31,
+  "arrivals": 33,
   "stations": 13,
-  "asOf": "2027-01-02T05:03:13.472Z"
+  "asOf": "2027-01-02T05:13:13.247Z"
  },
  "reservoirs": {
   "pctFull": 100,
@@ -324,10 +228,10 @@
  },
  "scooters": {
   "lime": {
-   "total": 4184,
-   "scooters": 4184,
+   "total": 4177,
+   "scooters": 4177,
    "ebikes": 0,
-   "updated": "2027-01-02T05:03:14.000Z"
+   "updated": "2027-01-02T05:13:13.000Z"
   },
   "bird": {
    "total": 1,
@@ -335,10 +239,10 @@
    "ebikes": 0,
    "updated": "2026-12-31T03:38:41.000Z"
   },
-  "asOf": "2027-01-02T05:03:14.748Z"
+  "asOf": "2027-01-02T05:13:14.670Z"
  },
  "airnow": {
-  "observed": "2027-01-02T04:00:00.000Z",
+  "observed": "2027-01-02T05:00:00.000Z",
   "readings": [
    {
     "parameter": "PM2.5",
@@ -352,6 +256,6 @@
    }
   ],
   "source": "New York Dept. of Environmental Conservation",
-  "asOf": "2027-01-02T05:03:15.139Z"
+  "asOf": "2027-01-02T05:13:15.014Z"
  }
 }
