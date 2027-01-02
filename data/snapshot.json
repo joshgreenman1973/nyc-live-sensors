@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-02T09:13:28.803Z",
+ "generated": "2027-01-02T09:23:28.440Z",
  "nyiso": {
-  "nycLoadMw": 4443.9053,
-  "isoLoadMw": 14785.5256,
-  "asOf": "2027-01-02T09:00:00.000Z",
+  "nycLoadMw": 4434.924,
+  "isoLoadMw": 14758.139100000002,
+  "asOf": "2027-01-02T09:10:00.000Z",
   "fuelMix": [
    {
     "fuel": "Dual Fuel",
-    "mw": 3364
+    "mw": 3361
    },
    {
     "fuel": "Natural Gas",
-    "mw": 3365
+    "mw": 3392
    },
    {
     "fuel": "Nuclear",
@@ -23,42 +23,52 @@
    },
    {
     "fuel": "Other Renewables",
-    "mw": 222
+    "mw": 218
    },
    {
     "fuel": "Wind",
-    "mw": 309
+    "mw": 346
    },
    {
     "fuel": "Hydro",
-    "mw": 2571
+    "mw": 2534
    }
   ],
-  "fuelAsOf": "2027-01-02T08:55:00.000Z",
-  "nycPriceMwh": 32.53,
-  "priceAsOf": "2027-01-02T09:10:00.000Z"
+  "fuelAsOf": "2027-01-02T09:05:00.000Z",
+  "nycPriceMwh": 33.05,
+  "priceAsOf": "2027-01-02T09:20:00.000Z"
  },
  "buoy": {
   "waveHeightM": 0.7,
   "domPeriodS": 12,
   "waterTempC": 9.6,
-  "windMs": 4,
-  "airTempC": 6.9,
-  "pressureHpa": 1017.3,
+  "windMs": 5,
+  "airTempC": 6.8,
+  "pressureHpa": 1017.1,
   "asOf": "2027-01-02T08:20:00.000Z"
  },
  "aircraft": {
-  "asOf": "2027-01-02T09:13:29.501Z",
+  "asOf": "2027-01-02T09:23:29.001Z",
   "ac": [
    {
-    "flight": "AMX007",
-    "r": "XA-ADL",
+    "flight": "JBU350",
+    "r": "N2027J",
+    "t": "A21N",
+    "category": "A3",
+    "alt_baro": 1475,
+    "gs": 168,
+    "lat": 40.5618,
+    "lon": -73.82
+   },
+   {
+    "flight": "MSR981",
+    "r": "SU-GET",
     "t": "B789",
     "category": "A5",
-    "alt_baro": 39000,
-    "gs": 518,
-    "lat": 40.8559,
-    "lon": -73.3949
+    "alt_baro": 30275,
+    "gs": 416,
+    "lat": 40.4287,
+    "lon": -73.8073
    }
   ]
  },
@@ -67,112 +77,112 @@
   "feedsOk": 8,
   "feeds": 8,
   "alerts": 12,
-  "asOf": "2027-01-02T09:13:29.864Z"
+  "asOf": "2027-01-02T09:23:29.454Z"
  },
  "rail": {
   "lirr": {
-   "trains": 10,
+   "trains": 11,
    "viaVehicles": true
   },
   "mnr": {
-   "trains": 122,
+   "trains": 127,
    "viaVehicles": true
   },
-  "asOf": "2027-01-02T09:13:29.953Z"
+  "asOf": "2027-01-02T09:23:29.552Z"
  },
  "ferry": {
   "vessels": 0,
   "positions": [],
-  "asOf": "2027-01-02T09:13:29.969Z"
+  "asOf": "2027-01-02T09:23:29.591Z"
  },
  "cameras": {
   "total": 976,
   "list": [
    {
-    "name": "9 Ave @ 49 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/404fac12-9b5c-430b-a01b-12b50d39521c/image"
+    "name": "2 Ave @ 125 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/1fe143ba-7133-422f-b594-d6712559c523/image"
    },
    {
-    "name": "Prospect Pkwy @ 3 Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/91c033b3-ecfd-4fb9-b27d-d256eb720789/image"
+    "name": "4 Ave @ Union St - 66.130",
+    "url": "https://webcams.nyctmc.org/api/cameras/53d62ac5-34f9-4d8f-82b9-0cecebc9c55a/image"
    },
    {
-    "name": "C1-SHE-02-SB_at_Cross_Brx_Expwy",
-    "url": "https://webcams.nyctmc.org/api/cameras/d67b0c15-549a-42f9-b99c-13023667f724/image"
+    "name": "C1-BRE-06_W - WB_at_CBX-Hutch_Int-EX6A",
+    "url": "https://webcams.nyctmc.org/api/cameras/b221fdc4-ca81-41ae-875e-bf0341377758/image"
    },
    {
-    "name": "Drumgoole Rd E @ Bloomingdale Rd",
-    "url": "https://webcams.nyctmc.org/api/cameras/53295394-387c-4a43-b472-52494ac8122e/image"
+    "name": "C3-SIE-04A-WB_at_Richmond Ave",
+    "url": "https://webcams.nyctmc.org/api/cameras/ef24beea-023c-4377-86c9-f9c8836c961b/image"
    },
    {
-    "name": "Kissena Blvd @ Sanford Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/e85785e6-d889-4811-8ba5-2e389942431f/image"
+    "name": "Cross Island Pkwy @ Throgsneck",
+    "url": "https://webcams.nyctmc.org/api/cameras/7bf1dd27-0a96-4381-bb7e-03123c4b7739/image"
    },
    {
-    "name": "7 Ave @ 40 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/5d055599-875a-4010-991f-e7e454889052/image"
+    "name": "Amsterdam Ave @ 79 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/fb31c502-9b4a-4c19-9b26-5b84a1a39ec3/image"
    },
    {
-    "name": "Bushwick Ave @ Cooper St",
-    "url": "https://webcams.nyctmc.org/api/cameras/a8805cdb-e305-42d0-b011-cb825380cf8e/image"
+    "name": "BB-47 North Rdwy @ West of Bklyn Twr",
+    "url": "https://webcams.nyctmc.org/api/cameras/a0d4d925-37f5-45f4-b25a-a65c6577c008/image"
    },
    {
-    "name": "PELHAM PKWY @ WILLIAMSBRIDGE RD",
-    "url": "https://webcams.nyctmc.org/api/cameras/4284c61f-eb9c-419d-99e4-48a7ef681e62/image"
+    "name": "C1-MDE-15-NB_at_Jerome_Ave-Ex13",
+    "url": "https://webcams.nyctmc.org/api/cameras/32bf4789-4142-4484-b110-88343799a40b/image"
    },
    {
-    "name": "Amboy Rd @ Annadale Rd",
-    "url": "https://webcams.nyctmc.org/api/cameras/ebd920f9-8522-4ae7-af8f-b887256fdaa1/image"
+    "name": "Narrows Rd South @ Fingerboard Rd",
+    "url": "https://webcams.nyctmc.org/api/cameras/7be9623c-4f70-4815-bc54-5f0411491b83/image"
    },
    {
-    "name": "Jackie Robinson Pkwy @ burns St",
-    "url": "https://webcams.nyctmc.org/api/cameras/c3005e2b-a94c-44ab-80a4-29e6be8700d5/image"
+    "name": "C5-LIE-28-EB_at_213th_St-Ex28",
+    "url": "https://webcams.nyctmc.org/api/cameras/5e0a8966-79ae-4a7b-9561-aca2c37b22ff/image"
    },
    {
-    "name": "Audobon Ave @ W 181 ST",
-    "url": "https://webcams.nyctmc.org/api/cameras/1ccb8d7c-43d4-450e-b40c-79527766db75/image"
+    "name": "6 Ave @ West Houston St",
+    "url": "https://webcams.nyctmc.org/api/cameras/04589f46-2429-4e26-ad46-12a1198e9a9c/image"
    },
    {
-    "name": "6 Ave @ 65 St - Ent EB BQE/Gowanus",
-    "url": "https://webcams.nyctmc.org/api/cameras/11ab327a-184e-4630-b510-485d18e4a896/image"
+    "name": "Gowanus Expy @ 49 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/2b4ed602-312d-4f31-a531-153ac33b4d87/image"
    },
    {
-    "name": "Bronx River Pkwy @ Wakefield Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/7badcb3f-7cb5-4fa6-90fd-40c3b6c40eac/image"
+    "name": "NB Cross Brx Expy-Webster Av Exit ramp @ E 174 St & Cater Av",
+    "url": "https://webcams.nyctmc.org/api/cameras/15c0758b-5c9a-4841-8514-c04bc7320c70/image"
    },
    {
-    "name": "C3-SIE-02-EB_at_WSE_Int-Ex3",
-    "url": "https://webcams.nyctmc.org/api/cameras/07f88e60-2b93-4bba-9784-8cac3c9b7f52/image"
+    "name": "C3-WSE-02-SB_at_Woodrow_Rd-Ex3",
+    "url": "https://webcams.nyctmc.org/api/cameras/54b2e31f-d9d7-43bd-b86f-3b15f4881ae8/image"
    },
    {
-    "name": "Rockaway Blvd @ Van Wyck Expy W S/R",
-    "url": "https://webcams.nyctmc.org/api/cameras/fb62b0fd-deb9-4a64-b114-17a5f01418a4/image"
+    "name": "QBB @ Crescent St",
+    "url": "https://webcams.nyctmc.org/api/cameras/1b3248f9-f26e-4f36-943f-b7a7731595fb/image"
    },
    {
-    "name": "7 Ave @ 32 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/1e60ade7-c760-48cf-acd9-d9d6cbfa9420/image"
+    "name": "Lexington Ave @ 72 St",
+    "url": "https://webcams.nyctmc.org/api/cameras/65440c6b-ee6c-4406-8542-2992b6edf3f5/image"
    },
    {
-    "name": "Bay Parkway @ Benson Ave",
-    "url": "https://webcams.nyctmc.org/api/cameras/374c2047-3868-47e0-9767-a1a701d3fc67/image"
+    "name": "C2-BQE-30B_W_at_Stewart Ave",
+    "url": "https://webcams.nyctmc.org/api/cameras/42e78c2b-3c70-47dc-8685-f1b5eca3deb5/image"
    },
    {
-    "name": "Major Deegan Expwy @ 225 St",
-    "url": "https://webcams.nyctmc.org/api/cameras/a65f8b8a-c0ba-4138-81a5-783ba837490d/image"
+    "name": "Pelham Shore Rd @ City Island Rd",
+    "url": "https://webcams.nyctmc.org/api/cameras/09afb231-ef10-470f-bf54-0f44fc2dc18f/image"
    }
   ],
-  "asOf": "2027-01-02T09:13:30.055Z"
+  "asOf": "2027-01-02T09:23:29.749Z"
  },
  "coned": {
-  "customersOut": 28,
+  "customersOut": 0,
   "customersServed": 3626606,
-  "outages": 1,
-  "asOf": "2027-01-02T09:05:00.000Z"
+  "outages": 0,
+  "asOf": "2027-01-02T09:20:00.000Z"
  },
  "path": {
-  "arrivals": 18,
+  "arrivals": 22,
   "stations": 13,
-  "asOf": "2027-01-02T09:13:30.275Z"
+  "asOf": "2027-01-02T09:23:29.947Z"
  },
  "reservoirs": {
   "pctFull": 100,
@@ -182,10 +192,10 @@
  },
  "scooters": {
   "lime": {
-   "total": 4205,
-   "scooters": 4205,
+   "total": 4206,
+   "scooters": 4206,
    "ebikes": 0,
-   "updated": "2027-01-02T09:13:31.000Z"
+   "updated": "2027-01-02T09:23:30.000Z"
   },
   "bird": {
    "total": 1,
@@ -193,7 +203,7 @@
    "ebikes": 0,
    "updated": "2026-12-31T03:38:41.000Z"
   },
-  "asOf": "2027-01-02T09:13:31.656Z"
+  "asOf": "2027-01-02T09:23:30.914Z"
  },
  "airnow": {
   "observed": "2027-01-02T09:00:00.000Z",
@@ -210,6 +220,6 @@
    }
   ],
   "source": "New York Dept. of Environmental Conservation",
-  "asOf": "2027-01-02T09:13:31.998Z"
+  "asOf": "2027-01-02T09:23:31.259Z"
  }
 }
